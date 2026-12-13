@@ -1,0 +1,16 @@
+Question_ID,Domain,Question,Required_Evidence,Response,Finding_Status
+VEN-001,Data governance,Is customer data used to train or improve shared models?,Contract language and configuration,Pending,Not assessed
+VEN-002,Privacy,What PHI is collected and for what purposes?,Data flow and privacy documentation,Pending,Not assessed
+VEN-003,Retention,What are retention and deletion timelines for prompts outputs and logs?,Retention schedule,Pending,Not assessed
+VEN-004,Subprocessors,Which subprocessors can process customer data?,Current subprocessor list,Pending,Not assessed
+VEN-005,Contracting,Will vendor execute a BAA where applicable?,Draft BAA and terms,Pending,Not assessed
+VEN-006,Security,How are data encrypted in transit and at rest?,Architecture and configuration evidence,Pending,Not assessed
+VEN-007,Identity,Does service support SSO MFA and role-based access?,Product documentation and test,Pending,Not assessed
+VEN-008,Logging,Are administrative and data access events logged?,Logging documentation,Pending,Not assessed
+VEN-009,Incident response,What are incident notification and cooperation obligations?,Contract and incident policy,Pending,Not assessed
+VEN-010,Model governance,How are model versions and material changes communicated?,Change policy and release notes,Pending,Not assessed
+VEN-011,Assurance,Are independent security assessments available?,Current assurance report,Pending,Not assessed
+VEN-012,Resilience,What availability backup and recovery commitments apply?,BCP/DR summary and SLA,Pending,Not assessed
+VEN-013,AI safety,How are hallucinations and unsafe outputs evaluated?,Evaluation methodology,Pending,Not assessed
+VEN-014,AI security,What controls address prompt injection and data exfiltration?,Threat model and test summary,Pending,Not assessed
+VEN-015,Exit,How are data export deletion and transition handled?,Exit plan,Pending,Not assessed

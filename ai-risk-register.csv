@@ -1,0 +1,11 @@
+Risk_ID,System_ID,Category,Risk_Statement,Likelihood,Impact,Inherent_Score,Inherent_Rating,Controls,Control_Status,Residual_Likelihood,Residual_Impact,Residual_Score,Residual_Rating,Owner,Treatment,Due_Date,Evidence_ID,Status
+AI-001,SYS-001,Clinical safety,"Hallucinated clinical fact may enter draft note and influence care",4,5,20,Critical,"Clinician review before finalization",Proposed,,,,,Clinical Informatics,Mitigate,,,Open
+AI-002,SYS-001,Privacy,"PHI in prompts or logs may be disclosed to unauthorized party",3,5,15,High,"Approved environment; access control; contract review",Proposed,,,,,Privacy Officer,Mitigate,,,Open
+AI-003,SYS-001,AI security,"Prompt injection in untrusted content may alter generated output",4,4,16,High,"Input handling; injection tests; output review",Proposed,,,,,Security Architect,Mitigate,,,Open
+AI-004,SYS-002,Clinical safety,"Stale or incomplete clinical information may produce inappropriate recommendation",4,5,20,Critical,"Freshness checks; clinician decision; escalation",Proposed,,,,,Pharmacy Informatics,Mitigate,,,Open
+AI-005,SYS-002,Fairness,"Performance may vary across patient groups",3,5,15,High,"Subgroup evaluation; monitoring; human review",Proposed,,,,,Clinical AI Owner,Mitigate,,,Open
+AI-006,SYS-002,Model governance,"Unannounced model change may alter behavior without reassessment",4,4,16,High,"Version tracking; change notification; revalidation",Proposed,,,,,AI System Owner,Mitigate,,,Open
+AI-007,SYS-001,Data integrity,"Incomplete source context may cause omission of relevant information",3,4,12,High,"Completeness checks; clinician review",Proposed,,,,,Clinical Informatics,Mitigate,,,Open
+AI-008,SYS-002,Identity,"Patient matching failure may use wrong record",2,5,10,High,"Identity verification; record binding controls",Proposed,,,,,IT Application Owner,Mitigate,,,Open
+AI-009,SYS-001,Availability,"AI service outage may disrupt documentation workflow",3,3,9,Moderate,"Manual fallback; vendor availability review",Proposed,,,,,IT Operations,Mitigate,,,Open
+AI-010,SYS-002,Human factors,"Overreliance may weaken independent clinical judgment",3,5,15,High,"Training; interface design; clinician accountability",Proposed,,,,,CMO Delegate,Mitigate,,,Open
