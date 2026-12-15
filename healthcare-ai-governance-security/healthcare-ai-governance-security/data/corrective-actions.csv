@@ -1,9 +1,0 @@
-Action_ID,Source,Action,Priority,Status,Owner
-CA-01,TTX-001,Add vendor escalation contacts to runbook,High,Open,TPRM
-CA-02,TTX-001,Verify log retrieval process,High,Open,Security
-CA-03,TTX-001,Document feature-disable procedure,High,Open,IT Owner
-CA-04,TTX-002,Add model version to incident capture form,High,Open,AI System Owner
-CA-05,TTX-002,Define clinical stop-use authority,High,Open,CMO Delegate
-CA-06,TTX-002,Create regression test pack,High,Open,Clinical AI Owner
-CA-07,TTX-002,Test rollback/version pinning,High,Open,IT and Vendor
-CA-08,TTX-002,Add output anomaly monitoring,Moderate,Open,System Owner

@@ -1,3 +1,0 @@
-Record_ID,Record_Type,System_ID,Severity,Status,Description
-TTX-001,Tabletop,SYS-001,SEV-2,Completed simulated,Suspected PHI exposure via vendor logs
-TTX-002,Tabletop,SYS-001,SEV-2,Completed simulated,Unsafe generated clinical note after model change

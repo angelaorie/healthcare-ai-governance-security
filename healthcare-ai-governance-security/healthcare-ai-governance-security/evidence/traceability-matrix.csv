@@ -1,9 +1,0 @@
-Requirement_ID,Requirement,Deliverable,Evidence,Status,Limitation
-TR-01,Governance accountability and decision rights,Charter,GOV-001,Designed,Fictional governance
-TR-02,Workforce AI use rules,Acceptable Use Policy,POL-AI-001,Designed,Not formally adopted
-TR-03,AI identification and tiering,Inventory,ai-system-inventory.csv; TIER-001,Simulated,Sample inventory only
-TR-04,Healthcare impact assessment,Use-case assessments,AIA-001; AIA-002,Simulated,Desk assessment; no clinical validation
-TR-05,Third-party due diligence,Vendor assessment,V-01 to V-15; VDR-001,Simulated,Fictional vendor responses
-TR-06,Risk treatment and ownership,Risk register,R-001 to R-020,Designed,Residual scores estimated
-TR-07,Incident readiness,Incident response,IR-AI-001; TTX-001; TTX-002,Simulated,Tabletop only
-TR-08,Executive reporting,Dashboard,index.html; dashboard-metrics.json,Calculated from synthetic data,Not production metrics
