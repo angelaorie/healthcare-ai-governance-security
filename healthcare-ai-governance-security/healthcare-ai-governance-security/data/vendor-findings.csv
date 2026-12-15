@@ -1,0 +1,7 @@
+Finding_ID,System_ID,Domain,Finding,Severity,Status,Owner
+VF-01,SYS-001,Privacy,BAA and PHI safeguards unconfirmed,High,Open,Legal and Privacy
+VF-02,SYS-001,Data governance,Retention deletion and training-use evidence incomplete,High,Open,Privacy
+VF-03,SYS-001,AI security,Prompt injection and exfiltration evidence absent,High,Open,Security
+VF-04,SYS-001,Model governance,Model-change notice and rollback unverified,High,Open,AI System Owner
+VF-05,SYS-001,Assurance,Independent assurance scope not reviewed,Moderate,Open,TPRM
+VF-06,SYS-001,Resilience,Recovery test evidence missing,Moderate,Open,IT Operations

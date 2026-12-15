@@ -1,0 +1,11 @@
+System_ID,System_Name,Use_Case,Owner,Department,AI_Type,Data_Classes,PHI_Involved,Lifecycle_Status,Risk_Tier,Human_Oversight,Approval_Status
+SYS-001,CareScribe,Clinical note drafting,Director Clinical Informatics,Clinical Operations,Generative AI,PHI; clinical data,Yes,Proposed,High,Clinician approves every note,Not approved
+SYS-002,RxRenew,Prescription renewal decision support,Pharmacy Informatics Lead,Pharmacy,AI decision support,PHI; medication data,Yes,Proposed,High,Clinician final decision,Not approved
+SYS-003,HelpDesk Assist,Internal IT knowledge search,IT Service Desk Manager,IT,RAG,Internal,No,Proposed,Moderate,Employee reviews,Not approved
+SYS-004,Revenue Forecast,Financial forecasting,Finance Analytics Lead,Finance,Predictive ML,Financial,No,Development,Moderate,Analyst reviews,Not approved
+SYS-005,Staff Scheduler,Workforce scheduling,HR Operations Lead,HR,Predictive optimization,Employee data,No,Proposed,High,Manager reviews,Not approved
+SYS-006,Imaging Triage Research,Research prioritization,Research Informatics Lead,Research,Computer vision,Clinical imaging,Yes,Research,High,Research clinician oversight,Not approved
+SYS-007,Patient FAQ Bot,Public website FAQs,Digital Experience Lead,Patient Experience,Generative AI,Public content,No,Proposed,Moderate,Content owner reviews,Not approved
+SYS-008,Claims Anomaly Detection,Claims review prioritization,Revenue Cycle Director,Revenue Cycle,Predictive ML,Claims/member data,Potentially,Proposed,High,Human investigator reviews,Not approved
+SYS-009,Supply Forecast,Inventory forecasting,Supply Chain Director,Operations,Predictive ML,Operational,No,Development,Low,Planner reviews,Not approved
+SYS-010,Call Summary Assistant,Contact center summaries,Contact Center Director,Patient Access,Generative AI,Potentially PHI,Potentially,Proposed,High,Agent reviews,Not approved
