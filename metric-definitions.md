@@ -1,17 +1,14 @@
-# Executive AI Governance Dashboard — Metric Definitions
+# Executive Dashboard Metric Definitions
+Metrics use synthetic CSV source data in `data/`; they are not real operational results.
 
-Use synthetic source data and label all figures simulated.
+| Metric | Calculation | Interpretation |
+|---|---|---|
+| Registered AI systems | Unique system IDs | Inventory count; reconcile against procurement/discovery |
+| Systems by tier | Count grouped by risk tier | Portfolio exposure distribution |
+| Approval status | Count grouped by status | Governance gate status, not authorization |
+| Open high/critical risks | High/critical inherent-rated risks not closed | Prioritization indicator |
+| Vendor findings by severity | Open findings grouped by severity | Third-party evidence gaps |
+| Incident exercises | Count tabletop records | Preparedness activity, not incident frequency |
+| Open corrective actions | Actions not closed | Remediation workload |
 
-| Metric | Definition |
-|---|---|
-| AI systems inventoried | Count unique registered system IDs |
-| Systems by risk tier | Count grouped by tier |
-| Systems by approval status | Count grouped by status |
-| Open high/critical risks | High/critical risks not closed |
-| Overdue actions | Open actions past due date |
-| Vendor findings by severity | Open findings grouped by severity |
-| Incidents by severity | Incidents grouped by severity and period |
-| Control evidence status | Proposed / implemented / tested / effective / gap |
-| Reassessment due | Systems with review date due or missing |
-
-Record source file, filters, calculation, reporting period, refresh date, and limitations. Do not mix proposed controls with tested controls. Missing data is not zero. Define thresholds with governance before assigning red/amber/green status.
+Update source CSVs, run `python dashboard/build_dashboard.py`, inspect output and confirm reporting period. Missing evidence is not zero risk. Do not treat designed controls as effective controls.

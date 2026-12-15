@@ -1,5 +1,2 @@
-# Disclaimer and Data Handling
-
-This is a fictional portfolio simulation. Organizations, systems, vendors, people, approvals, scores, incidents, and results are invented unless explicitly cited.
-
-Do not use real PHI, PII, credentials, API keys, employer data, production logs, or confidential vendor information. Synthetic tests do not prove clinical validity, safety, fairness, HIPAA compliance, or regulatory compliance. Real deployment requires qualified clinical, privacy, legal, security, compliance, and procurement review.
+# Disclaimer
+This is a fictional portfolio simulation. All named organizations, systems, vendors, people, decisions, risk scores, findings, incidents, metrics and test outcomes are invented. No real PHI, PII, credentials, employer information, production logs or vendor-confidential information is included. Nothing establishes HIPAA compliance, FDA status, clinical validity, clinical safety, security effectiveness or production deployment. This is not legal, medical, regulatory, compliance or security advice.

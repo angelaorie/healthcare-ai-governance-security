@@ -1,24 +1,12 @@
 # Meridian Health Network — Organization Profile
+**ID:** ORG-001 | **Status:** Fictional scenario
 
-**Document ID:** ORG-001 | **Version:** 0.1 | **Status:** Draft — simulated
+Meridian Health Network (MHN) is a fictional U.S. provider with hospitals, outpatient clinics, pharmacy services and centralized IT/security/privacy/compliance functions.
 
-Meridian Health Network (MHN) is a fictional U.S. healthcare provider with hospitals, outpatient clinics, and centralized IT, security, privacy, compliance, and clinical operations.
+**Objectives:** improve documentation efficiency; support safe renewal triage; protect patient safety, privacy, security and availability; govern AI from intake through retirement.
 
-## Business objectives
-- Improve clinical documentation efficiency.
-- Reduce administrative burden in routine renewal workflows.
-- Protect patient safety, privacy, security, accountability, and clinician oversight.
-- Establish repeatable AI lifecycle governance.
+**Stakeholders:** executive sponsor, CISO, CIO, CMO, Privacy Officer, Legal, Compliance, Clinical Informatics, Pharmacy Informatics, Procurement/TPRM, AI system owners and Internal Audit.
 
-## Stakeholders
-Executive sponsor; CISO; CMO; Privacy Officer; Legal; Compliance; CIO; Clinical Operations; Pharmacy; Procurement/TPRM; AI system owners; Internal Audit.
+**Boundaries:** CareScribe drafts notes; clinicians review and approve. RxRenew provides decision support only; clinicians make final decisions. Neither system has autonomous authority in this scenario.
 
-## Assumptions
-- All systems and data are fictional or synthetic.
-- CareScribe drafts notes; clinicians review and approve.
-- RxRenew provides decision support only; no autonomous prescription execution.
-- Vendor capabilities and contracts are simulated.
-- No production deployment or real PHI is involved.
-
-## Out of scope
-EHR integration, real patient decisions, real PHI, clinical efficacy claims, formal certification, and legal determinations of FDA or state regulatory status.
+**Unknowns requiring due diligence:** vendor hosting, model architecture/version, retention, training use, subprocessors, data residency, integration paths and clinical workflow. Out of scope: real patient care, real PHI, production EHR integration, clinical efficacy claims, legal determinations and certification.

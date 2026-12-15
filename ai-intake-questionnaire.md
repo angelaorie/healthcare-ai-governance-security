@@ -1,29 +1,23 @@
 # AI System Intake Questionnaire
+1. What problem is addressed and what non-AI alternatives were considered?
+2. What is intended use, prohibited use and expected benefit?
+3. Who is accountable business owner and technical owner?
+4. Which users, patients, employees or populations are affected?
+5. Is the system built internally, vendor-provided or configured?
+6. What model/provider/version, retrieval sources, tools, agents or fine-tuning are involved?
+7. Can model behavior, subprocessors or data practices change without notice?
+8. What are deployment, fallback, rollback and retirement plans?
+9. What data is input, retrieved, generated, logged, retained and shared?
+10. Does it include PHI, PII, employee, financial or confidential information?
+11. Is data used for training, fine-tuning, analytics or product improvement?
+12. What are retention, deletion, location, access and subprocessor arrangements?
+13. Could output affect patient care, rights, employment, access or finances?
+14. Who reviews output and can override or stop the workflow?
+15. What happens when data is missing, conflicting, stale or out of scope?
+16. Has subgroup performance, accessibility and foreseeable misuse been evaluated?
+17. How are identity, least privilege, encryption, logging, secrets and vulnerabilities handled?
+18. How are prompt injection, data leakage, model abuse and supply-chain risks addressed?
+19. What independent assurance, penetration testing and incident evidence exists?
+20. What contract, BAA where applicable, audit, notification and exit provisions apply?
 
-## Business purpose
-1. What problem is being solved? What alternatives were considered?
-2. What is intended use and explicitly prohibited use?
-3. Who is the accountable business owner?
-
-## System and model
-4. Internal, vendor-provided, or configured?
-5. Model type/version? Retrieval, tools, agents, fine-tuning, or external APIs?
-6. Can the vendor change the model without notice?
-
-## Data
-7. What data is input, retrieved, generated, logged, and retained?
-8. Does it include PHI, PII, employee, financial, or confidential information?
-9. Is customer data used for model training or product improvement?
-10. Where is data processed and which subprocessors are involved?
-
-## Impact and oversight
-11. Could output affect patient care, rights, employment, or financial outcomes?
-12. Who reviews and can override output?
-13. What happens when the system is uncertain, unavailable, or wrong?
-14. Which populations may be affected differently?
-
-## Security and evidence
-15. What identity, encryption, logging, monitoring, and vulnerability controls exist?
-16. How are prompt injection, data leakage, and abuse addressed?
-17. What are incident notification, rollback, and exit arrangements?
-18. Attach data-flow diagrams, privacy terms, BAA where applicable, assurance reports, model documentation, and test evidence.
+Attach architecture/data-flow diagrams, data inventory, privacy review, vendor evidence, validation plan, threat model, training and monitoring plan.

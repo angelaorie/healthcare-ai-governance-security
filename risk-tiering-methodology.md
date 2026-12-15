@@ -1,12 +1,11 @@
 # AI Risk Tiering Methodology
-
-This is a proposed portfolio method, not a regulatory classification. Consider intended use, affected population, data sensitivity, autonomy, plausible harm, scale, detectability, and reversibility.
+Proposed portfolio method, not a regulatory classification. Consider intended use, affected population, data sensitivity, autonomy, plausible severity, scale, detectability, reversibility and human oversight.
 
 | Tier | Description | Minimum governance |
 |---|---|---|
-| Critical | Could cause severe/irreversible harm or make consequential decisions with little oversight | Executive and clinical/legal review; enhanced validation; explicit authorization; continuous monitoring |
-| High | Processes PHI or influences clinical or other consequential workflows | Full impact/risk assessment; privacy/security/vendor review; human oversight |
-| Moderate | Limited impact, controlled data, meaningful human review | Intake, security review, owner, proportionate testing |
-| Low | Narrow administrative use, no sensitive data or consequential impact | Inventory, approved-tool controls, periodic review |
+| Critical | Plausible severe/irreversible harm or consequential action with weak oversight | Executive and clinical/legal review; enhanced independent validation; explicit authorization; heightened monitoring |
+| High | Processes PHI or materially influences clinical/consequential workflow | Full impact/risk assessment; privacy, security, clinical and vendor review; human oversight and monitoring |
+| Moderate | Bounded impact and controlled data with meaningful human review | Inventory; proportionate assessment/security review; owner; periodic review |
+| Low | Narrow administrative use without sensitive data or consequential effect | Inventory; approved-tool controls; owner; periodic reassessment |
 
-Tiering is not based only on a numerical score. Elevate where context or plausible worst-case impact warrants. Reassess after material changes.
+Do not average away a severe hazard. Escalate based on plausible harm and context even if a numeric score is lower. Reassess after material change and at least annually.

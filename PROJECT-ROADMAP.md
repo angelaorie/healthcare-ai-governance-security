@@ -1,21 +1,15 @@
-# 12-Week Project Roadmap
+# Project Roadmap
+The 12-week schedule is optional pacing, not a prerequisite. The complete simulated artifacts are included now.
 
-| Weeks | Workstream | Exit evidence |
-|---|---|---|
-| 1 | Organization context and scope | Profile, boundaries, assumptions |
-| 1–2 | Governance charter | Committee, RACI, decision rights |
-| 2–3 | Acceptable use policy | Policy and scenario tests |
-| 3–4 | Inventory | Intake, ten systems, risk tiers |
-| 4–6 | Risk and impact assessments | CareScribe and RxRenew assessments |
-| 6–7 | Vendor assessment | Questionnaire, evidence gaps, decision |
-| 7–8 | Risk register | Scoring method, owners, treatments |
-| 8–10 | Incident response | Playbook, two tabletop exercises |
-| 10–12 | Dashboard | Reproducible metrics and executive brief |
+| Stage | Evidence |
+|---|---|
+| Organization context and scope | `docs/00-context/organization-profile.md` |
+| Governance accountability | `docs/01-charter/ai-governance-charter.md` |
+| Workforce requirements | `docs/02-policy/ai-acceptable-use-policy.md` |
+| System identification | `data/ai-system-inventory.csv` and intake/tiering docs |
+| Impact and risk assessment | `docs/04-assessment/` and risk register |
+| Vendor due diligence | `docs/05-vendor/` |
+| Incident readiness | `docs/07-incident-response/` |
+| Executive reporting | `dashboard/` and `docs/08-dashboard/` |
 
-## Definition of done
-- Eight deliverables are version-controlled with owners, dates, and status.
-- All simulated information is labeled.
-- High/critical risks have owners, treatment plans, due dates, and evidence references.
-- Dashboard metrics reconcile to source data.
-- At least five risks are traceable from inventory through assessment, control, evidence, and monitoring.
-- No sensitive or confidential data is committed.
+Completion means all eight artifacts are present, source data is synthetic and labeled, risks have owners/treatments, tabletop decisions and gaps are documented, dashboard calculations reconcile to source data, and no simulated result is presented as production proof.

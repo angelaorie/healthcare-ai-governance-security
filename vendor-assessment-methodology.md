@@ -1,24 +1,10 @@
 # Third-Party AI Vendor Assessment Methodology
-
-Assess vendor governance, privacy, security, model management, resilience, and contractual safeguards for the intended use case.
+Assess data governance (training use, purpose, retention, deletion, location); privacy (PHI flows, BAA where applicable, subprocessors, support access); security (identity, encryption, logging, vulnerability management, incident response); model governance (version disclosure, change notice, evaluation, rollback); AI security (prompt injection, output handling, exfiltration); resilience (availability, DR, exit); assurance (independent reports, scope, exceptions, testing); and contract (notification, audit rights, data ownership, permitted use, termination).
 
 ## Evidence hierarchy
-1. Contractual commitments and BAA where applicable.
-2. Current, scope-relevant independent assurance reports.
-3. Architecture, data-flow, and security documentation.
-4. Product configuration evidence and demonstrations.
-5. Policies and questionnaire responses.
-6. Verbal assurances (lowest confidence; mark unverified).
+Signed contractual commitments; current scope-relevant independent assurance; architecture/configuration evidence; test results; formal policies; questionnaire responses; verbal statements. Vendor assertions are not verified evidence until corroborated.
 
-## Review domains
-Data use/training; retention/deletion; PHI and BAA; access/encryption/logging; subprocessors/data location; model versioning/change control; prompt injection/output handling; incident notification; resilience; audit rights; termination and exit.
+## Decision rules
+Defer/reject for unresolved critical privacy/security issues, unacceptable PHI safeguards, unclear data-use rights or no viable exit. Conditional approval requires remediable gaps, compensating controls, owner, due date and authorized acceptance. Approval requires evidence review and accountable sign-off.
 
-## Finding severity
-Critical: unacceptable exposure; reject or remediate immediately.
-High: material gap; remediate before approval or obtain authorized exception.
-Moderate: tracked remediation required.
-Low: routine improvement.
-
-Decision: Approved / Conditionally approved / Deferred / Rejected. Record evidence, gaps, controls, owners, due dates, and approval authority.
-
-All vendor responses in this portfolio must be labeled fictional. Do not attribute invented statements to real vendors.
+All vendor responses in this portfolio are fictional.

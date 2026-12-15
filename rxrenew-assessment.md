@@ -1,18 +1,17 @@
 # RxRenew — AI Risk and Impact Assessment
+**ID:** AIA-002 | **Provisional tier:** High | **Status:** Simulated desk assessment
 
-**Assessment ID:** AIA-002 | **Status:** Draft — simulated
-
-## Use case
-Evaluates routine prescription-renewal requests and provides a recommendation or escalation flag for clinician review. It does not issue, transmit, or execute prescriptions.
+## Intended use
+Prioritizes routine prescription-renewal requests and provides an informational recommendation or escalation flag for qualified clinician review. It does not approve, issue, transmit or execute prescriptions.
 
 ## Principal risks
-Stale/incomplete clinical information; missed contraindication or interaction; patient-record mismatch; hallucinated or misinterpreted data; subgroup performance differences; failure to escalate; automation bias; unauthorized model/rule changes; PHI exposure; prompt injection; poor auditability; scope creep toward autonomous execution.
+Stale/incomplete clinical context; missed contraindication or interaction; wrong-patient matching; failure to escalate; subgroup performance differences; automation bias; unauthorized model/rule change; PHI exposure; prompt injection; poor auditability; scope creep toward autonomous execution.
 
-## Safeguards to evaluate
-Clinician retains final decision; data-freshness and identity checks; missing/contradictory/out-of-scope data trigger escalation; clinical rule validation by qualified personnel; subgroup evaluation; version/change control; access controls, logging, encryption; explicit prohibition on autonomous execution; monitoring and rollback.
+## Required safeguards
+Identity and record-binding checks; data-freshness rules; missing/conflicting/out-of-scope data routed to a human; clinical governance of criteria; clinician final decision; explicit prohibition on autonomous execution; access controls, audit logs, encryption, model/version control, subgroup evaluation, monitoring, fallback and rollback.
 
-## Synthetic tests
-Test stale data, missing fields, identity mismatch, conflicting inputs, unsupported requests, and escalation routing. Do not use results to claim medical efficacy or clinical safety.
+## Synthetic test plan
+Test missing fields, stale data, patient identity mismatch, conflicting medication lists, out-of-scope requests and escalation routing. These are not clinical validation and cannot establish medical efficacy or safety.
 
-## Preliminary recommendation
-Decision-support pilot only, subject to review and approval. No autonomous prescription execution.
+## Recommendation
+**Defer operational approval** pending clinical validation, privacy/security review, vendor due diligence, workflow design and evidence autonomous actions are technically disabled. Scope expansion triggers reassessment.
