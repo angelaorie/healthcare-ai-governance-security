@@ -1,2 +1,0 @@
-# Disclaimer
-This is a fictional portfolio simulation. All named organizations, systems, vendors, people, decisions, risk scores, findings, incidents, metrics and test outcomes are invented. No real PHI, PII, credentials, employer information, production logs or vendor-confidential information is included. Nothing establishes HIPAA compliance, FDA status, clinical validity, clinical safety, security effectiveness or production deployment. This is not legal, medical, regulatory, compliance or security advice.
